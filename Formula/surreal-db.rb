@@ -1,7 +1,7 @@
 class SurrealDb < Formula
   desc "Scalable, distributed, collaborative, document-graph database"
   homepage "https://surrealdb.com"
-  version "4.1.0"
+  version "4.1.1"
 
   # The database alone, as the `surreal` formula installed it until 3.2.3. Its
   # executable is `surreal-db`, because `surreal` is now the CLI, which runs
@@ -10,23 +10,23 @@ class SurrealDb < Formula
 
   on_macos do
     on_arm do
-      url "https://download.surrealdb.com/v4.1.0/surreal-v4.1.0.darwin-arm64.tgz"
-      sha256 "41c19319278cbf6931556e78339f9968809995d06d37758befa7a53a43cbbf29"
+      url "https://download.surrealdb.com/v4.1.1/surreal-v4.1.1.darwin-arm64.tgz"
+      sha256 "e021b1d14a58dababed2ed30d42dd76823fdde2d17ba84cb75335acd17da8176"
     end
     on_intel do
-      url "https://download.surrealdb.com/v4.1.0/surreal-v4.1.0.darwin-amd64.tgz"
-      sha256 "20500922dbf5b3ee667ad94a03acf3370bf1396257b734953b6eea18aad4a0ee"
+      url "https://download.surrealdb.com/v4.1.1/surreal-v4.1.1.darwin-amd64.tgz"
+      sha256 "bf50917108a074c3518f79ae7c9c0e0bf99b00089e0df56e6d60a4f4e63aafa1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.surrealdb.com/v4.1.0/surreal-v4.1.0.linux-arm64.tgz"
-      sha256 "2d97e68c514e7d9b8eac397a1a2009dc9ccb5a9802e4ffcc138bc5af098bd934"
+      url "https://download.surrealdb.com/v4.1.1/surreal-v4.1.1.linux-arm64.tgz"
+      sha256 "a9560b24d9b010b3b898c7ac8552efb0a36741dc78af844ab6b7a0719579a707"
     end
     on_intel do
-      url "https://download.surrealdb.com/v4.1.0/surreal-v4.1.0.linux-amd64.tgz"
-      sha256 "65224540f59b1ec4461aecd4011e0b485fc9052c2f3571f388219c02a5b511bd"
+      url "https://download.surrealdb.com/v4.1.1/surreal-v4.1.1.linux-amd64.tgz"
+      sha256 "79f2404bbb043eea19539dc87d21d2eec55fe5502dd77a18b6b4b4aae58bd4b7"
     end
   end
 
